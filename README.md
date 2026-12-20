@@ -101,7 +101,7 @@ The project includes three main visualisations:
 - `simulated_price_paths_AMZN.png` - Visualisations of potential future price movements for Amazon.
 - `simulated_price_paths_MSFT.png` - Visualisations of potential future price movements for Microsoft.
 - `stock_correlation_heatmap.png` - A comparison of the historical relationships between the three stocks.
-- `report.pdf` – Summary of the mathematical methodology and findings.
+- `FRM_Report.pdf` – Summary of the mathematical methodology and findings.
 
 ## Disclaimer
 
