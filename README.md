@@ -71,9 +71,20 @@ The project includes three main visualisations:
 
 ## Key Findings
 
-*To be completed after running the simulation.*
-
-This section will summarise the main numerical findings, including portfolio volatility, the probability of loss, VaR, Expected Shortfall and the impact of diversification.
+| Measure | Result |
+|:---|---:|
+| **Apple (AAPL) annualised volatility** | 27.87% |
+| **Amazon (AMZN) annualised volatility** | 36.80% |
+| **Microsoft (MSFT) annualised volatility** | 28.56% |
+| Apple–Amazon correlation | 0.48 |
+| Apple–Microsoft correlation | 0.53 |
+| Amazon–Microsoft correlation | 0.61 |
+| **Probability of portfolio loss** | 32.62% |
+| 95% Value at Risk (VaR) | £2,595.51 |
+| 95% Expected Shortfall (ES) | £3,351.25 |
+| Historical annualised portfolio return | 10.44% |
+| Historical annualised portfolio volatility | 25.97% |
+| Sharpe ratio | 0.286 |
 
 ## Limitations
 
