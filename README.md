@@ -85,6 +85,11 @@ This section will summarise the main numerical findings, including portfolio vol
 ## Repository Contents
 
 - `frm_proj_mc_sim.ipynb` – Python notebook containing the full analysis and simulation.
+- `portfolio_distribution.png` - Histogram illustrating the distribution of simulated final portfolio values.
+- `simulated_price_paths_AAPL.png` - Visualisations of potential future price movements for Apple.
+- `simulated_price_paths_AMZN.png` - Visualisations of potential future price movements for Amazon.
+- `simulated_price_paths_MSFT.png` - Visualisations of potential future price movements for Microsoft.
+- `stock_correlation_heatmap.png` - A comparison of the historical relationships between the three stocks.
 - `report.pdf` – Summary of the mathematical methodology and findings.
 
 ## Disclaimer
